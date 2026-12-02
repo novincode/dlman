@@ -24,6 +24,8 @@ export interface LocaleMeta {
 
 export const LOCALES: LocaleMeta[] = [
   { code: "en", name: "English", nativeName: "English", dir: "ltr", font: "inter" },
+  { code: "es", name: "Spanish", nativeName: "Español", dir: "ltr", font: "inter" },
+  { code: "fr", name: "French", nativeName: "Français", dir: "ltr", font: "inter" },
   { code: "fa", name: "Persian", nativeName: "فارسی", dir: "rtl", font: "vazirmatn" },
   { code: "zh-CN", name: "Chinese (Simplified)", nativeName: "简体中文", dir: "ltr", font: "cjk" },
 ];

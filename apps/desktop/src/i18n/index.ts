@@ -3,7 +3,9 @@ import { initReactI18next } from "react-i18next";
 import { DEFAULT_LOCALE } from "./config";
 import { applyLocale, bootLanguage, bootFont } from "./apply";
 import en from "./locales/en/translation.json";
+import es from "./locales/es/translation.json";
 import fa from "./locales/fa/translation.json";
+import fr from "./locales/fr/translation.json";
 import zhCN from "./locales/zh-CN/translation.json";
 
 /**
@@ -13,7 +15,9 @@ import zhCN from "./locales/zh-CN/translation.json";
  */
 export const resources = {
   en: { translation: en },
+  es: { translation: es },
   fa: { translation: fa },
+  fr: { translation: fr },
   "zh-CN": { translation: zhCN },
 } as const;
 
