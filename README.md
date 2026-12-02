@@ -99,6 +99,16 @@ If you care about **speed, reliability, and control**, DLMan is for you.
 - Browser extensions for Chrome, Firefox, Edge
 - 100% free and open source
 
+### 🌐 Interface Languages
+
+| Language | Locale |
+|----------|--------|
+| English | `en` |
+| Spanish | `es` |
+| French | `fr` |
+| Persian (فارسی) | `fa` |
+| Simplified Chinese (简体中文) | `zh-CN` |
+
 ---
 
 ## Download

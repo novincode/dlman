@@ -342,7 +342,6 @@
       "wed": "周三"
     },
     "editDesc": "修改队列设置和外观。",
-    "editTitle": "编辑队列",
     "icon": "图标",
     "maxConcurrent": "最大并行下载数：{{n}}",
     "name": "名称",
@@ -489,29 +488,6 @@
     "retryDelay": "重试延迟（秒）",
     "retryDelayHint": "重试之间的等待时间。默认：30 秒。",
     "retrySettings": "重试设置",
-    "tempStorage": {
-      "title": "临时/缓存存储",
-      "description": "下载进行时，其分段会写入临时文件夹，然后合并到最终文件中。选择临时文件的存储位置。",
-      "auto": {
-        "label": "自动（推荐）",
-        "desc": "使用快速系统磁盘，仅在系统磁盘无法容纳下载时切换到目标驱动器。适合大多数用户。"
-      },
-      "appdata": {
-        "label": "系统磁盘（最快）",
-        "desc": "始终将临时文件存放在系统磁盘的应用数据文件夹中。适合下载到慢速外部驱动器（如 HDD）时使用。"
-      },
-      "destination": {
-        "label": "文件旁边",
-        "desc": "将临时文件存放在最终文件旁边的隐藏文件夹中。适合下载非常大的文件到外部驱动器，避免填满系统磁盘。"
-      },
-      "custom": {
-        "label": "自定义文件夹",
-        "desc": "将临时文件写入您选择的文件夹，例如快速 SSD。"
-      },
-      "customFolder": "自定义临时文件夹",
-      "customPlaceholder": "/path/to/fast/temp/folder",
-      "selectCustomTitle": "选择临时文件夹"
-    },
     "saveChanges": "保存更改",
     "savedLoginsDesc": "保存需要订阅的网站的凭据。下载时会自动应用匹配的凭据。",
     "savedLoginsTitle": "已保存的登录信息",
@@ -536,6 +512,29 @@
       "notifications": "通知",
       "proxy": "代理",
       "savedLogins": "已保存的登录信息"
+    },
+    "tempStorage": {
+      "appdata": {
+        "desc": "始终将临时文件存放在系统磁盘的应用数据文件夹中。适合下载到慢速外部驱动器（如 HDD）时使用。",
+        "label": "系统磁盘（最快）"
+      },
+      "auto": {
+        "desc": "使用快速系统磁盘，仅在系统磁盘无法容纳下载时切换到目标驱动器。适合大多数用户。",
+        "label": "自动（推荐）"
+      },
+      "custom": {
+        "desc": "将临时文件写入您选择的文件夹，例如快速 SSD。",
+        "label": "自定义文件夹"
+      },
+      "customFolder": "自定义临时文件夹",
+      "customPlaceholder": "/path/to/fast/temp/folder",
+      "description": "下载进行时，其分段会写入临时文件夹，然后合并到最终文件中。选择临时文件的存储位置。",
+      "destination": {
+        "desc": "将临时文件存放在最终文件旁边的隐藏文件夹中。适合下载非常大的文件到外部驱动器，避免填满系统磁盘。",
+        "label": "文件旁边"
+      },
+      "selectCustomTitle": "选择临时文件夹",
+      "title": "临时/缓存存储"
     },
     "theme": "主题",
     "themeDark": "深色",
